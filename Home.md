@@ -1,1 +1,3 @@
-[example](https://crowded-table.surge.sh/)Welcome to the css_blend wiki!
+[example](https://crowded-table.surge.sh/)
+
+![](https://crowded-table.surge.sh/)
